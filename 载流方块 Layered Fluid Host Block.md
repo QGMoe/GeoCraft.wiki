@@ -79,7 +79,7 @@ For the same host block type:
 
 The full height of a block is divided into **720,720 equal vertical units**. One such unit represents the **minimum height granularity** of a layer. Layers stack vertically to form the block’s total fluid storage space.
 
-Most layered fluid host blocks have **8 layers**, each with a height of **90,090**, which is exactly **\frac{1}{8}** **of a full block**.
+Most layered fluid host blocks have **8 layers**, each with a height of **90,090**, which is exactly **1/8 of a full block**.
 
 For the vast majority of host blocks:
 
